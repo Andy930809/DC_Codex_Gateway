@@ -1,0 +1,20 @@
+.test
+
+# Local environments
+.venv/
+.env
+.env.*
+
+# Local configuration
+/config/gateway.toml
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+pytest-cache-files-*/
+
+# Runtime data
+/runtime/
+*.db

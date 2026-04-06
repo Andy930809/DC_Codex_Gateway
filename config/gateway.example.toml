@@ -1,0 +1,26 @@
+log_level = 'INFO'
+
+[discord]
+token = 'YOUR_DISCORD_BOT_TOKEN'
+mention_only = true
+allowed_guild_ids = ['123456789012345678']
+application_id = ''
+sync_commands = true
+
+[codex]
+bin = 'codex'
+args = ['app-server']
+experimental_api = true
+client_name = 'discord_codex_gateway'
+client_title = 'Discord Codex Gateway'
+client_version = '0.1.0'
+opt_out_notification_methods = []
+request_timeout_seconds = 30.0
+startup_timeout_seconds = 20.0
+
+[database]
+path = '../runtime/gateway.db'
+
+[workspaces.gateway]
+path = 'D:\\Github\\your-workspace'
+description = 'replace with your local workspace path'
